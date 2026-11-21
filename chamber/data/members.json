@@ -75,7 +75,7 @@
         "websiteUrl": "https://magangaestate.co.zw/",
         "industry": "Agriculture and berries",
         "address": "Marondera, Zimbabwe",
-        "membershipLevel": "Member"
+        "membershipLevel": "Gold"
     },
     {
         "name": "Peterhouse",
@@ -88,7 +88,7 @@
         "websiteUrl": "https://peterhousegroup.co.zw/",
         "industry": "Education",
         "address": "Marondera, Zimbabwe",
-        "membershipLevel": "Member"
+        "membershipLevel": "Silver"
     },
     {
         "name": "Pick n Pay",
@@ -101,7 +101,7 @@
         "websiteUrl": "https://picknpay.co.zw/",
         "industry": "Retail and groceries",
         "address": "Marondera, Zimbabwe",
-        "membershipLevel": "Member"
+        "membershipLevel": "Silver"
     },
     {
         "name": "Ruzawi",

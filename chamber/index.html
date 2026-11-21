@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Marondera Chamber of Commerce</title>
+    <meta name="author" content="S. Alvin Svinurai">
+    <meta name="description" content="Connect with Marondera businesses, find local events, and explore opportunities through the Marondera Chamber of Commerce.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles-small.css">
+    <link rel="stylesheet" href="styles/styles-large.css">
+    <script src="scripts/scripts.js" defer></script>
+    <script src="scripts/home.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+    <meta property="og:title" content="Home | Marondera Chamber of Commerce">
+    <meta property="og:description" content="Connect with Marondera businesses, find local events, and explore opportunities through the Marondera Chamber of Commerce.">
+    <meta property="og:image" content="https://svinry.github.io/wdd231/chamber/images/Maganga%20Estate.jpg">
+    <meta property="og:url" content="https://svinry.github.io/wdd231/chamber/index.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="keywords" content="Marondera, Chamber of Commerce, Zimbabwe, local business, events">
+</head>
+<body>
+    <div class="page-layout">
+        <header class="site-header">
+            <div class="brand">
+                <img class="brand-logo" src="images/marondera-coat-of-arms.jpg" width="53" height="75" alt="Marondera coat of arms">
+                <span class="brand-name">Marondera Chamber of Commerce</span>
+            </div>
+            <div class="navigation">
+                <nav class="menu" aria-label="Main navigation">
+                    <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+                    <a href="#" class="nav-link">Discover</a>
+                    <a href="directory.html" class="nav-link">Directory</a>
+                    <a href="join.html" class="nav-link">Join</a>
+                </nav>
+                <button class="dark-mode-toggle" type="button" aria-label="Toggle dark mode"><img src="images/moon-eclipse.png" alt=""></button>
+                <button class="menu-toggle" id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+        <main class="home-main">
+            <section class="hero" aria-labelledby="welcome-heading">
+                <img class="hero-image" src="images/Maganga Estate.jpg" width="815" height="306" alt="Farmers working in a field near Marondera">
+                <div class="hero-copy">
+                    <h1 id="welcome-heading">Growing business in Marondera</h1>
+                    <p>Local connections. A stronger business community.</p>
+                    <a class="call-to-action" href="join.html">Join the Chamber</a>
+                </div>
+            </section>
+
+            <div class="home-content">
+                <section class="home-section events-section" aria-labelledby="events-heading">
+                    <h2 class="section-title" id="events-heading">Upcoming event</h2>
+                    <article class="event-card">
+                        <p class="event-date"><time datetime="2026-12-10">10 December 2026</time></p>
+                        <h3>Business networking morning</h3>
+                        <p>Meet local business owners and make new connections in the Marondera business community.</p>
+                    </article>
+                </section>
+
+                <section class="home-section weather-section" aria-labelledby="weather-heading">
+                    <h2 class="section-title" id="weather-heading">Marondera weather</h2>
+                    <div class="weather-current" id="weather-current" aria-live="polite" aria-busy="true">
+                        <p>Loading current conditions…</p>
+                    </div>
+                    <h3 class="forecast-heading">3-day forecast</h3>
+                    <div class="weather-forecast" id="weather-forecast" aria-live="polite" aria-busy="true"></div>
+                </section>
+
+                <section class="home-section spotlights-section" aria-labelledby="spotlights-heading">
+                    <h2 class="section-title" id="spotlights-heading">Member spotlights</h2>
+                    <div class="spotlight-list" id="spotlight-list" aria-live="polite" aria-busy="true">
+                        <p>Loading local businesses…</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="info">
+                <div class="contact-info">
+                    <span>Marondera Chamber of Commerce</span>
+                    <p>123 First Street</p>
+                    <p>Marondera, Zimbabwe</p>
+                    <p>info@marondercommerce.org</p>
+                    <p>+2421234567</p>
+                </div>
+                <div class="developer-info">
+                    <span>WDD231 Class Project</span>
+                    <span>S. Alvin Svinurai</span>
+                    <p>&copy;<span id="currentYear"></span> Marondera Chamber of Commerce</p>
+                    <p id="lastModified"></p>
+                </div>
+            </div>
+            <div class="links-container">
+                <ul class="social-links">
+                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><img src="images/youtube-icon.png" height="45" width="45" alt="YouTube"></a></li>
+                    <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"><img src="images/linkedin-icon.png" height="45" width="45" alt="LinkedIn"></a></li>
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer"><img src="images/x-icon.png" height="45" width="45" alt="X"></a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
