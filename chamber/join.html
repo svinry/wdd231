@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join | Marondera Chamber of Commerce</title>
+    <meta name="author" content="S. Alvin Svinurai">
+    <meta name="description" content="Apply to join the Marondera Chamber of Commerce and choose a membership level.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles-small.css">
+    <link rel="stylesheet" href="styles/styles-large.css">
+    <script src="scripts/scripts.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+    <meta property="og:title" content="Join | Marondera Chamber of Commerce">
+    <meta property="og:description" content="Apply to join the Marondera Chamber of Commerce.">
+    <meta property="og:image" content="https://svinry.github.io/wdd231/chamber/images/marondera-coat-of-arms.jpg">
+    <meta property="og:url" content="https://svinry.github.io/wdd231/chamber/join.html">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <div class="page-layout">
+        <header class="site-header">
+            <div class="brand">
+                <img class="brand-logo" src="images/marondera-coat-of-arms.jpg" width="53" height="75" alt="Marondera coat of arms">
+                <span class="brand-name">Marondera Chamber of Commerce</span>
+            </div>
+            <div class="navigation">
+                <nav class="menu" aria-label="Main navigation">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="#" class="nav-link">Discover</a>
+                    <a href="directory.html" class="nav-link">Directory</a>
+                    <a href="join.html" class="nav-link active" aria-current="page">Join</a>
+                </nav>
+                <button class="dark-mode-toggle" type="button" aria-label="Toggle dark mode"><img src="images/moon-eclipse.png" alt=""></button>
+                <button class="menu-toggle" id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+        <main class="join-main">
+            <h1 class="page-title">Join the Chamber</h1>
+            <div class="join-layout">
+                <form class="join-form" method="get" action="thankyou.html">
+                    <fieldset>
+                        <legend>Applicant and organization</legend>
+
+                        <label for="first-name">First name
+                            <input id="first-name" name="firstName" type="text" title="Applicant's first name" autocomplete="given-name" required>
+                        </label>
+
+                        <label for="last-name">Last name
+                            <input id="last-name" name="lastName" type="text" title="Applicant's last name" autocomplete="family-name" required>
+                        </label>
+
+                        <label for="organization-title">Organizational title
+                            <input id="organization-title" name="organizationTitle" type="text" title="Applicant's organizational title" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
+                        </label>
+
+                        <label for="email">Email address
+                            <input id="email" name="email" type="email" title="Applicant's email address" autocomplete="email" placeholder="name@example.com" required>
+                        </label>
+
+                        <label for="phone">Mobile phone number
+                            <input id="phone" name="phone" type="tel" title="Applicant's mobile phone number" autocomplete="tel" required>
+                        </label>
+
+                        <label for="organization">Business/organization name
+                            <input id="organization" name="organization" type="text" title="Business or organization name" autocomplete="organization" required>
+                        </label>
+
+                        <label for="membership">Membership level
+                            <select id="membership" name="membership" title="Choose a membership level" required>
+                                <option value="" selected disabled>Choose a level</option>
+                                <option value="np">NP Membership</option>
+                                <option value="bronze">Bronze Membership</option>
+                                <option value="silver">Silver Membership</option>
+                                <option value="gold">Gold Membership</option>
+                            </select>
+                        </label>
+
+                        <label for="description">Business/organization description
+                            <textarea id="description" name="description" title="Description of the business or organization" rows="4"></textarea>
+                        </label>
+
+                        <input id="timestamp" name="timestamp" type="hidden">
+                        <input type="submit" value="Submit Membership Application">
+                    </fieldset>
+                </form>
+
+                <section class="membership-section" aria-labelledby="membership-heading">
+                    <h2 id="membership-heading">Membership levels</h2>
+                    <div class="membership-grid">
+                        <article class="membership-card level-np">
+                            <h3>NP Membership</h3>
+                            <p>No fee for nonprofit organizations.</p>
+                            <button type="button" class="benefits-link" data-dialog="np-dialog">View benefits</button>
+                        </article>
+                        <article class="membership-card level-bronze">
+                            <h3>Bronze Membership</h3>
+                            <p>Build local visibility and connections.</p>
+                            <button type="button" class="benefits-link" data-dialog="bronze-dialog">View benefits</button>
+                        </article>
+                        <article class="membership-card level-silver">
+                            <h3>Silver Membership</h3>
+                            <p>Expand promotion and training opportunities.</p>
+                            <button type="button" class="benefits-link" data-dialog="silver-dialog">View benefits</button>
+                        </article>
+                        <article class="membership-card level-gold">
+                            <h3>Gold Membership</h3>
+                            <p>Maximize sponsorship and advertising benefits.</p>
+                            <button type="button" class="benefits-link" data-dialog="gold-dialog">View benefits</button>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="info">
+                <div class="contact-info">
+                    <span>Marondera Chamber of Commerce</span>
+                    <p>123 First Street</p>
+                    <p>Marondera, Zimbabwe</p>
+                    <p>info@marondercommerce.org</p>
+                    <p>+2421234567</p>
+                </div>
+                <div class="developer-info">
+                    <span>WDD231 Class Project</span>
+                    <span>S. Alvin Svinurai</span>
+                    <p>&copy;<span id="currentYear"></span> Marondera Chamber of Commerce</p>
+                </div>
+            </div>
+            <div class="links-container">
+                <ul class="social-links">
+                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><img src="images/youtube-icon.png" height="45" width="45" alt="YouTube"></a></li>
+                    <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"><img src="images/linkedin-icon.png" height="45" width="45" alt="LinkedIn"></a></li>
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer"><img src="images/x-icon.png" height="45" width="45" alt="X"></a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <dialog id="np-dialog" aria-labelledby="np-dialog-title">
+        <h2 id="np-dialog-title">NP Membership benefits</h2>
+        <ul><li>Chamber directory listing</li><li>Free networking events</li><li>Community resources</li></ul>
+        <button type="button" class="close-dialog">Close</button>
+    </dialog>
+    <dialog id="bronze-dialog" aria-labelledby="bronze-dialog-title">
+        <h2 id="bronze-dialog-title">Bronze Membership benefits</h2>
+        <ul><li>All NP benefits</li><li>Member training</li><li>Event discounts</li></ul>
+        <button type="button" class="close-dialog">Close</button>
+    </dialog>
+    <dialog id="silver-dialog" aria-labelledby="silver-dialog-title">
+        <h2 id="silver-dialog-title">Silver Membership benefits</h2>
+        <ul><li>All Bronze benefits</li><li>Directory promotion</li><li>Social media promotion</li></ul>
+        <button type="button" class="close-dialog">Close</button>
+    </dialog>
+    <dialog id="gold-dialog" aria-labelledby="gold-dialog-title">
+        <h2 id="gold-dialog-title">Gold Membership benefits</h2>
+        <ul><li>All Silver benefits</li><li>Website spotlight placement</li><li>Event sponsorship opportunities</li></ul>
+        <button type="button" class="close-dialog">Close</button>
+    </dialog>
+</body>
+</html>

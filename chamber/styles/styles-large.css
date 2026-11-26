@@ -115,3 +115,14 @@
         height: 4.5rem;
     }
 }
+
+@media (min-width: 768px) {
+    .join-layout {
+        grid-template-columns: minmax(18rem, 1.35fr) minmax(16rem, .65fr);
+        align-items: start;
+    }
+
+    .membership-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

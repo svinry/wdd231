@@ -634,3 +634,168 @@ body {
     color: var(--color-bg-tertiary);
     overflow-wrap: anywhere;
 }
+
+.join-main,
+.thankyou-main {
+    width: min(100%, 80rem);
+    margin: 0 auto;
+    padding: 1rem clamp(1rem, 5vw, 4rem) 2rem;
+}
+
+.join-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+}
+
+.join-form fieldset {
+    display: grid;
+    gap: .85rem;
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / .18);
+    border-radius: .5rem;
+}
+
+.join-form legend,
+.membership-section h2,
+.confirmation-card h2 {
+    color: var(--color-primary);
+    font-family: var(--heading-font);
+    font-weight: 700;
+}
+
+.join-form label {
+    display: grid;
+    gap: .35rem;
+    font-weight: 700;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+    width: 100%;
+    min-height: 2.7rem;
+    padding: .65rem;
+    border: 1px solid var(--color-primary);
+    border-radius: .3rem;
+    background: white;
+    color: var(--color-text);
+    font: inherit;
+}
+
+.join-form textarea {
+    min-height: 6.5rem;
+    resize: vertical;
+}
+
+.join-form input[type="submit"] {
+    border: 0;
+    background: var(--color-primary);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.membership-section h2 {
+    margin: 0 0 .75rem;
+}
+
+.membership-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+}
+
+.membership-card {
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / .16);
+    border-left: 5px solid var(--color-accent1);
+    border-radius: .45rem;
+    background: var(--color-background);
+    box-shadow: 1px 2px 6px rgb(0 0 0 / .12);
+    opacity: 0;
+    transform: translateY(.75rem);
+    animation: membership-arrival .55s ease-out forwards;
+}
+
+.level-bronze { animation-delay: .12s; }
+.level-silver { animation-delay: .24s; }
+.level-gold { animation-delay: .36s; }
+
+@keyframes membership-arrival {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.membership-card h3 {
+    margin: 0 0 .35rem;
+    color: var(--color-primary);
+    font-family: var(--heading-font);
+}
+
+.membership-card p {
+    margin: .35rem 0 .75rem;
+}
+
+.benefits-link,
+.back-link,
+.close-dialog {
+    display: inline-block;
+    border: 0;
+    border-radius: .3rem;
+    background: var(--color-accent1);
+    color: var(--color-text);
+    padding: .55rem .75rem;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+dialog {
+    width: min(90vw, 28rem);
+    border: 1px solid var(--color-primary);
+    border-radius: .5rem;
+    padding: 1.25rem;
+    color: var(--color-text);
+    box-shadow: 2px 3px 12px rgb(0 0 0 / .25);
+}
+
+dialog::backdrop {
+    background: rgb(19 22 20 / .55);
+}
+
+.confirmation-card {
+    max-width: 42rem;
+    padding: 1.25rem;
+    border: 1px solid rgb(0 0 0 / .16);
+    border-radius: .5rem;
+    background: var(--color-background);
+    box-shadow: 1px 2px 6px rgb(0 0 0 / .12);
+}
+
+.confirmation-card dl {
+    display: grid;
+    gap: .6rem;
+    margin: 1rem 0 1.25rem;
+}
+
+.confirmation-card dl div {
+    display: grid;
+    grid-template-columns: minmax(8.5rem, 1fr) minmax(0, 2fr);
+    gap: .5rem;
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--color-bg-secondary);
+}
+
+.confirmation-card dt {
+    font-weight: 700;
+}
+
+.confirmation-card dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
