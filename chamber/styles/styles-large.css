@@ -92,6 +92,47 @@
     }
 }
 
+@media (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "town market"
+            "hospital market"
+            "rail tsindi"
+            "showgrounds tsindi"
+            "imire rufaro";
+        align-items: stretch;
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "town town market rail"
+            "hospital showgrounds market rail"
+            "tsindi showgrounds imire imire"
+            "tsindi rufaro imire imire";
+    }
+}
+
+@media (hover: hover) and (min-width: 641px) {
+    .discover-card figure img {
+        transition: filter .2s ease, transform .2s ease;
+    }
+
+    .discover-card:hover figure img {
+        filter: saturate(1.1);
+        transform: scale(1.03);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card figure img {
+        transition: none;
+    }
+}
+
 @media (min-width: 1100px) {
     .home-content {
         grid-template-columns: minmax(0, 1fr) minmax(18rem, .8fr) minmax(0, 1.4fr);

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Marondera | Marondera Chamber of Commerce</title>
+    <meta name="author" content="S. Alvin Svinurai">
+    <meta name="description" content="Explore Marondera's business centre, market, transport, heritage and nearby attractions for visitors and prospective chamber members.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preload" as="image" href="images/marondera-city-centre.webp" fetchpriority="high">
+    <link rel="modulepreload" href="data/discover.mjs">
+    <link rel="stylesheet" href="styles/styles-small.css">
+    <link rel="stylesheet" href="styles/styles-large.css">
+    <script src="scripts/scripts.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
+    <script src="scripts/getdates.js" defer></script>
+    <meta property="og:title" content="Discover Marondera | Marondera Chamber of Commerce">
+    <meta property="og:description" content="Discover Marondera's local commerce, agricultural activity, heritage and nearby destinations.">
+    <meta property="og:image" content="https://svinry.github.io/wdd231/chamber/images/discover-social.webp">
+    <meta property="og:url" content="https://svinry.github.io/wdd231/chamber/discover.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="keywords" content="Marondera, Zimbabwe, local business, market, agriculture, heritage, visitors">
+</head>
+<body class="discover-page">
+    <div class="page-layout">
+        <header class="site-header">
+            <div class="brand">
+                <img class="brand-logo" src="images/marondera-coat-of-arms.jpg" width="53" height="75" alt="Coat of arms of Marondera">
+                <span class="brand-name">Marondera Chamber of Commerce</span>
+            </div>
+            <div class="navigation">
+                <nav class="menu" aria-label="Main navigation">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="discover.html" class="nav-link active" aria-current="page">Discover</a>
+                    <a href="directory.html" class="nav-link">Directory</a>
+                    <a href="join.html" class="nav-link">Join</a>
+                </nav>
+                <button class="dark-mode-toggle" type="button" aria-label="Toggle dark mode"><img src="images/moon-eclipse.png" alt=""></button>
+                <button class="menu-toggle" id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+        <main class="discover-main" id="main-content">
+            <section class="discover-intro" aria-labelledby="discover-heading">
+                <h1 class="page-title" id="discover-heading">Discover Marondera</h1>
+                <p>Explore the places, services and experiences that make Marondera a welcoming place to visit, work and do business.</p>
+            </section>
+
+            <p class="visit-message" id="visit-message" role="status" aria-live="polite">Welcome! Let us know if you have any questions.</p>
+
+            <section class="area-profile" aria-labelledby="profile-heading">
+                <h2 id="profile-heading">Marondera at a glance</h2>
+                <p>Marondera District, the general area serving Marondera town had 136,173 residents as of the 2022 Population Census. The city highlights agriculture, education and the Harare–Mutare corridor as regional strengths.</p>
+            </section>
+
+            <section class="places-section" aria-labelledby="places-heading">
+                <h2 class="section-title" id="places-heading">Places to explore</h2>
+                <div class="discover-grid" id="discover-grid" aria-live="polite" aria-busy="true"></div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="info">
+                <div class="contact-info">
+                    <span>Marondera Chamber of Commerce</span>
+                    <p>123 First Street</p>
+                    <p>Marondera, Zimbabwe</p>
+                    <p>info@marondercommerce.org</p>
+                    <p>+2421234567</p>
+                </div>
+                <div class="developer-info">
+                    <span>WDD231 Class Project</span>
+                    <span>S. Alvin Svinurai</span>
+                    <p>&copy;<span id="currentYear"></span> Marondera Chamber of Commerce</p>
+                    <p id="lastModified"></p>
+                </div>
+            </div>
+            <div class="links-container">
+                <ul class="social-links">
+                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><img src="images/youtube-icon.png" height="45" width="45" alt="YouTube"></a></li>
+                    <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"><img src="images/linkedin-icon.png" height="45" width="45" alt="LinkedIn"></a></li>
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer"><img src="images/x-icon.png" height="45" width="45" alt="X"></a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

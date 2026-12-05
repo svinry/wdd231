@@ -20,6 +20,12 @@ body {
     color: var(--color-text)
 }
 
+body.discover-page {
+    margin: 0;
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
 .page-layout {
     display: grid;
     grid-template-rows: auto 1fr auto;
@@ -798,4 +804,146 @@ dialog::backdrop {
 .confirmation-card dd {
     margin: 0;
     overflow-wrap: anywhere;
+}
+
+.discover-main {
+    width: min(100%, 80rem);
+    margin: 0 auto;
+    padding: 1rem clamp(1rem, 5vw, 4rem) 2rem;
+}
+
+.discover-intro,
+.area-profile {
+    margin-bottom: 1rem;
+}
+
+.discover-intro p,
+.area-profile p {
+    max-width: 70ch;
+    line-height: 1.55;
+}
+
+.visit-message {
+    display: flex;
+    align-items: center;
+    min-height: 3.25rem;
+    margin: 1rem 0;
+    padding: .8rem 1rem;
+    border-left: 4px solid var(--color-primary);
+    border-radius: .25rem;
+    background: var(--color-bg-secondary);
+    font-weight: 700;
+}
+
+.area-profile {
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / .16);
+    border-radius: .5rem;
+    background: var(--color-background);
+}
+
+.area-profile h2,
+.places-section > .section-title {
+    margin: 0 0 .5rem;
+    color: var(--color-primary);
+    font-family: var(--heading-font);
+}
+
+.area-profile p {
+    margin: .4rem 0 0;
+}
+
+.area-profile a,
+.place-map-link {
+    color: var(--color-bg-tertiary);
+    font-weight: 600;
+}
+
+.places-section > .section-title {
+    margin-bottom: 1rem;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "town"
+        "hospital"
+        "rail"
+        "showgrounds"
+        "market"
+        "tsindi"
+        "imire"
+        "rufaro";
+    gap: 1rem;
+}
+
+.discover-card {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / .16);
+    border-radius: .5rem;
+    background: var(--color-background);
+    box-shadow: 1px 2px 6px rgb(0 0 0 / .12);
+}
+
+.discover-card h2 {
+    margin: 0 0 .65rem;
+    color: var(--color-primary);
+    font-family: var(--heading-font);
+    font-size: 1.3rem;
+    line-height: 1.25;
+}
+
+.discover-card figure {
+    margin: 0 0 .75rem;
+    overflow: hidden;
+    border-radius: .3rem;
+}
+
+.discover-card figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.discover-card address {
+    margin-bottom: .5rem;
+    font-size: .95rem;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.discover-card > p {
+    margin: .5rem 0 .75rem;
+    line-height: 1.5;
+}
+
+.learn-more {
+    min-height: 2.5rem;
+    padding: .5rem .85rem;
+    border: 0;
+    border-radius: .3rem;
+    background: var(--color-accent1);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.learn-more:focus-visible,
+.place-map-link:focus-visible {
+    outline: 3px solid var(--color-bg-tertiary);
+    outline-offset: 3px;
+}
+
+.place-map-link {
+    display: block;
+    margin-top: .75rem;
+}
+
+.place-map-link[hidden] {
+    display: none;
 }
